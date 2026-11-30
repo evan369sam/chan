@@ -3,55 +3,106 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My Academic Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shih-Hsien Chan</title>
+
     <style>
         body {
-            font-family: Arial, sans-serif;
-            max-width: 800px;
-            margin: 60px auto;
-            padding: 20px;
+            background-color: white;
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
             line-height: 1.8;
-            color: #333;
         }
-        h1, h2 { color: #243b53; }
-        nav a {
-            margin-right: 20px;
-            color: #2563eb;
-            text-decoration: none;
+
+        .container {
+            max-width: 900px;
+            margin: 100px auto;
+            padding: 30px;
+            display: flex;
+            align-items: flex-start;
+            gap: 50px;
+        }
+
+        .profile-photo {
+            width: 250px;
+            height: auto;
+        }
+
+        .intro {
+            flex: 1;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        a {
+            color: #2456a6;
+            text-decoration: underline;
+        }
+
+        a:hover {
+            color: #153568;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+                margin: 30px auto;
+                gap: 25px;
+            }
+
+            .profile-photo {
+                width: 200px;
+            }
         }
     </style>
 </head>
+
 <body>
-    <h1>Your Name</h1>
-    <p>Ph.D. Student in Political Science<br>
-    University of Georgia</p>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#cv">CV</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <main class="container">
 
-    <hr>
+        <img src="photo.jpg"
+             alt="Shih-Hsien Chan"
+             class="profile-photo">
 
-    <h2 id="about">About Me</h2>
-    <p>I am a Ph.D. student in Political Science
-    at the University of Georgia.</p>
+        <div class="intro">
 
-    <h2 id="research">Research Interests</h2>
-    <ul>
-        <li>Comparative Politics</li>
-        <li>Political Polarization</li>
-        <li>Misinformation</li>
-        <li>Quantitative Methods</li>
-    </ul>
+            <h1>Shih-Hsien Chan</h1>
 
-    <h2 id="cv">Curriculum Vitae</h2>
-    <a href="cv.pdf">Download my CV</a>
+            <p>
+                I am a Ph.D. student in the Department of
+                International Affairs at the University of Georgia.
+                I major in Comparative Politics with a minor
+                in Research Methodology.
+            </p>
 
-    <h2 id="contact">Contact</h2>
-    <p>your-email@uga.edu</p>
+            <p>
+                My research interests include East Asian politics,
+                political communication, political psychology,
+                and misinformation.
+            </p>
+
+            <p>
+                You can find my curriculum vitae
+                <a href="cv.pdf" target="_blank" rel="noopener">
+                    here (PDF)
+                </a>.
+            </p>
+
+        </div>
+
+    </main>
+
 </body>
 </html>
